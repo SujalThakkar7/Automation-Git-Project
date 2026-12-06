@@ -1,0 +1,13 @@
+
+
+<suite name="Grouping Suite">
+
+    <test name="Grouping Test">
+
+        <classes>
+            <class name="org.testng.qa.Grouping"/>
+        </classes>
+
+    </test>
+
+</suite>
